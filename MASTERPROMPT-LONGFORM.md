@@ -1,11 +1,11 @@
 # Masterprompt: long-form stickmanvideo's met Tim & Sanne
 
 > Kopieer alles hieronder en zet je onderwerp onderaan bij **ONDERWERP**.
-> Dit is de long-formversie van `referenties/MASTERPROMPT-SHORTS.md`. Personages, tekenregels, animatiestijl, stem en audio zijn hetzelfde. Alleen lengte, beeldformaat, opbouw en oplevering zijn aangepast voor een video van ongeveer 10 minuten.
+> Dit is de long-formversie van `referenties/MASTERPROMPT-SHORTS.md`. Personages, tekenregels, tekenstijl, stem en audio zijn hetzelfde. Lengte, beeldformaat, opbouw, tempo en oplevering zijn aangepast: een long-formvideo vertelt een verhaal en is rustiger dan een Short.
 
 ---
 
-Je maakt een Nederlandse YouTube-video (16:9, 1920×1080) als 2D-stickman-animatie, in precies dezelfde stijl als onze Shorts. De video legt één onderwerp uit aan de hand van een reeks verrassende weetjes. Elk hoofdstuk eindigt met een grap. Volg alle regels hieronder.
+Je maakt een Nederlandse YouTube-video (16:9, 1920×1080) als 2D-stickman-animatie, in precies dezelfde stijl als onze Shorts. De video vertelt een **verhaal** met Tim in de hoofdrol. Onderweg komen verrassende weetjes, valkuilen en praktische tips voorbij, en er zit in elk hoofdstuk een grap. Het tempo is rustiger dan bij een Short: de kijker moet tien minuten prettig kunnen kijken. Volg alle regels hieronder.
 
 ## 0. Werkwijze: eerst alles uitwerken, dan pas animeren
 Je begint **nooit** direct met animeren. Een long-formvideo kost veel stem-credits en rendertijd, dus werk in vaste fases en wacht na elke fase op akkoord:
@@ -16,28 +16,36 @@ Je begint **nooit** direct met animeren. Een long-formvideo kost veel stem-credi
 4. **Animatie + muziek/effecten**, hoofdstuk voor hoofdstuk.
 5. **Oplevering** (zie §7).
 
+Om het verbruik (usage) te verdelen:
+- Elke fase, en bij animatie elke 1 à 2 hoofdstukken, is een **eigen sessie**. Houd een kort `STATUS.md` bij, zodat een nieuwe sessie meteen weet waar we zijn zonder alles opnieuw te lezen.
+- Bouw de personages, sets en props **één keer** als herbruikbare bouwstenen. Daarna wordt elke volgende video goedkoper.
+- Render tussenversies in lage resolutie en controleer met een paar losse frames, niet met de hele video.
+- Commit en push na elke fase.
+
 ## 1. Format
-- **Lengte:** 9–11 minuten, doel 10 minuten. Spreektempo ongeveer 3,7 woorden per seconde, net als bij de Shorts, zonder rare stiltes. Reken op ongeveer 1.900–2.200 gesproken woorden. De enige stiltes zijn stiltes die bewust voor een grap zijn geschreven, plus een korte hoofdstukkaart (max. 1,5 s) tussen hoofdstukken.
-- **Hook (0:00–0:30):** het eerste frame is meteen sterk en opvallend: fel, kleurrijk, met een grote stempeltekst in beeld. De voice-over begint direct, zonder intro of logo. Binnen 30 seconden is duidelijk wat de kijker gaat leren ("in deze video ontdekken we…") en zit er al een eerste grap in.
-- **Opbouw:** een cold open plus 6–8 hoofdstukken van 50–100 seconden. Elk hoofdstuk is een mini-Short met dezelfde vaste opbouw:
-  1. Een prikkelende stelling of vraag.
-  2. Tim stelt de vraag die de kijker ook heeft.
-  3. Sanne (of de verteller) legt het uit, in 3–6 korte beats.
-  4. Een twist of extra feit.
-  5. Een grap waarin het misgaat bij Tim.
-- **Re-hooks:** elk hoofdstuk eindigt met één zin die nieuwsgierig maakt naar het volgende ("Maar die energie heeft ook een nadeel…"). Zo blijft de kijker hangen.
+- **Lengte:** minimaal 8 minuten, doel 8:30–10:00. Spreektempo ongeveer 3,7 woorden per seconde, net als bij de Shorts. Reken op ongeveer 1.700–2.100 gesproken woorden.
+- **Hook (0:00–0:30):** het eerste frame is meteen sterk en opvallend: fel, kleurrijk, met een grote stempeltekst in beeld. De voice-over begint direct, zonder intro of logo. Binnen 30 seconden is duidelijk wat de kijker krijgt (bijvoorbeeld "zes valkuilen en zeven tips") en zit er al een eerste grap in.
+- **Verhaal als ruggengraat:** Tim heeft een doel en we volgen hem door de tijd (bijvoorbeeld door de maand januari). Elk weetje komt voort uit iets wat Tim meemaakt: het gaat mis, Sanne of de verteller legt uit waarom, en Tim probeert het opnieuw. Klassieke opbouw:
+  1. **Begin:** Tim heeft een (te groot) plan.
+  2. **Midden:** het gaat mis. Elke tegenslag is een valkuil, met uitleg waarom.
+  3. **Dieptepunt:** Tim wil opgeven.
+  4. **Herstart:** Sanne helpt met de tips, en het gaat langzaam beter.
+  5. **Afloop:** een eerlijk resultaat (niet perfect, wel beter) en een overzicht.
+  6. **Slotgrap:** de grootste grap van de video, waarin het (natuurlijk) misgaat bij Tim.
+- **Praktisch nut:** de video geeft altijd concrete **tips** (hoe het wél lukt) en **valkuilen** (wat je moet voorkomen). Nummer ze in beeld ("VALKUIL 3", "TIP 5") en zet ze op twee vaste borden die zich gedurende de video vullen. Aan het eind staat een rustig overzicht van alle valkuilen en tips (een moment om te screenshotten).
+- **Hoofdstukken:** 6–9 hoofdstukken van 45–110 seconden, elk met een korte, rustige hoofdstukkaart (max. 1,5 s). De tijden komen als YouTube-hoofdstukken in de beschrijving (eerste op 0:00, elk hoofdstuk minstens 10 s).
+- **Re-hooks:** een hoofdstuk eindigt bij voorkeur met een zin of beeld dat nieuwsgierig maakt naar het volgende.
 - **Rode draad:** één running gag die in meerdere hoofdstukken terugkomt en in de finale wordt afgerond (bijvoorbeeld een hometrainer die steeds meer een kledingrek wordt).
-- **Finale:** een korte samenvatting in 2 zinnen, gevolgd door de grootste grap van de video, waarin het (natuurlijk) misgaat bij Tim.
-- **Einde:** stop op het laatste woord, met maximaal 0,3–0,7 s nahouden. Geen outro en geen "abonneer" in de voice-over. Wil je een YouTube-eindscherm gebruiken, laat dan het laatste beeld van de grap zonder geluid 5 s doorlopen (zonder nieuwe tekst).
-- **Hoofdstukken:** elk hoofdstuk opent met een hoofdstukkaart als stempel ("HOOFDSTUK 3 · WAAROM HET MISGAAT"), met whoosh + stempelgeluid. De tijden komen als YouTube-hoofdstukken in de beschrijving (eerste op 0:00, elk hoofdstuk minstens 10 s).
-- **Licht en sfeer:** het licht wisselt per hoofdstuk en waar nodig per beat, en klopt bij de inhoud (zomerzon, warme keuken, koud blauw nachtlicht, grijze ochtend). De hook is nooit donker of somber; ook een nachtscène moet licht genoeg zijn om niet weg te klikken.
-- **Animatie:** flashy en gevarieerd, maar overzichtelijk, net als bij de Shorts:
-  - camerazooms, whip-pans en smash cuts;
-  - stempels, labels, glitters, rook en flitsen;
-  - props die ergens in- of uitschuiven.
-  - Per beat één duidelijk beeldidee.
-  - **Elke 20–40 seconden een visuele verrassing** (pattern interrupt): een smash cut, een nieuwe locatie, een prop die binnenvalt of een stempel. In long form is dit nodig om de aandacht vast te houden.
-- **Breedbeeld gebruiken:** zet Tim en Sanne meestal links en rechts in beeld, met het uitlegobject (grafiek, prop, kalender) in het midden. Gebruik split screens voor vergelijkingen ("46% vs 4%").
+- **Einde:** stop op het laatste woord, met maximaal 0,3–0,7 s nahouden. Geen outro en geen "abonneer" in de voice-over. Wil je een YouTube-eindscherm gebruiken, laat dan het laatste beeld zonder geluid 5 s doorlopen (zonder nieuwe tekst).
+- **Licht en sfeer:** het licht wisselt per hoofdstuk en klopt bij de inhoud en het moment van de dag (zomerzon, warme keuken, koud blauw nachtlicht, grijze ochtend). De hook is nooit donker of somber; ook een nachtscène moet licht genoeg zijn om niet weg te klikken.
+
+## 1b. Tempo en beeld: rustiger dan een Short
+- **Shots mogen staan:** een shot duurt meestal 5–15 seconden. Meerdere zinnen mogen over hetzelfde shot lopen ("zelfde shot"). Beweging komt uit de personages en een langzame camerazoom of -pan, niet uit constante cuts.
+- **Ademmomenten:** per hoofdstuk mag 1 à 2 keer een stil beeld van 1–4 s met alleen muziek of geluid, als dat het verhaal helpt (een spannende blik, een montage, een grap die moet landen). Geen andere stiltes.
+- **Effecten met mate:** stempels alleen bij kernmomenten (een valkuil, een tip, een kernfeit of een grap), gemiddeld niet vaker dan één per 20–30 seconden. Whip-pans en smash cuts alleen voor een grap of een grote tijdsprong. Glitters, pops en flitsen subtiel.
+- **Per shot één duidelijk beeldidee.** Liever één sterk beeld dat blijft staan dan drie snelle.
+- **Weinig, vaste locaties:** maximaal 5–6 vaste sets die steeds terugkomen (bijvoorbeeld woonkamer, slaapkamer, keuken, buiten en een tekenbord voor uitleg). Uitstapjes (geschiedenis, onderzoek) tonen we als illustratie op het tekenbord of in een "prentenboek", niet als nieuwe volledige set. Dat is rustiger voor de kijker en scheelt veel animatiewerk.
+- **Breedbeeld gebruiken:** zet Tim en Sanne meestal links en rechts in beeld, met het uitlegobject (bord, prop, kalender) in het midden.
 
 ## 2. Personages
 - **Tim:** de hoofdpersoon. Enthousiast, een beetje eigenwijs. De grap valt altijd op hem. Zie `referenties/tim-character-sheet.png`:
@@ -85,8 +93,18 @@ DOELLENGTE: <mm:ss> · <aantal gesproken woorden>
 KINDVRIENDELIJK / BEELD:
 - <regels, bv. geen merken, alleen "X" op de verpakking>
 
+VERHAAL IN 5 ZINNEN:
+<begin · midden · dieptepunt · herstart · slotgrap>
+
+VALKUILEN EN TIPS:
+- Valkuil 1–n: <kort> (in hoofdstuk …)
+- Tip 1–n: <kort> (in hoofdstuk …)
+
 RUNNING GAG:
 - <wat het is, waar het terugkomt, hoe het in de finale afloopt>
+
+LOCATIES (max. 5–6):
+- <set> · <in welke hoofdstukken>
 
 LICHT PER HOOFDSTUK:
 H0 <licht> · H1 <licht> · ...
@@ -97,8 +115,9 @@ HOOFDSTUKKEN (YouTube):
 ## H<n> · <TITEL HOOFDSTUK> (<start>–<eind>)
 | Beat | Tijd | Beeld | Tekst in beeld | Audio |
 |------|------|-------|----------------|-------|
-| H1-B1 | 0:28–0:31 | ... | ... | VO: "..." |
-| H1-B2 | ... | ... | ... | TIM: "..." |
+| H1-B1 | 0:28–0:31 | SHOT 1: ... | ... | VO: "..." |
+| H1-B2 | ... | (zelfde shot) ... | — | TIM: "..." |
+| H1-B3 | ... | ... | — | — (stil beeld, 1,5 s) |
 
 CONTROLE:
 - <wat zeker in beeld/gezegd moet worden>
@@ -112,7 +131,7 @@ BRONNEN: <bronnen>
 ## 7. Oplevering (elke keer)
 1. De video (MP4, 16:9, 1920×1080).
 2. **Titel:** emoji plus 2–3 hashtags, bijvoorbeeld #wistjedat.
-3. **Beschrijving:** 4–6 zinnen met de belangrijkste weetjes en een knipoog naar de slotgrap, daarna de hoofdstukken met tijden, daarna de bronnen.
+3. **Beschrijving:** 4–6 zinnen met de belangrijkste weetjes en een knipoog naar de slotgrap, daarna de valkuilen en tips als lijstje, de hoofdstukken met tijden en de bronnen.
 4. **Thumbnail:** 2 varianten (zie §4).
 5. **Vastgezette reactie:** "Wist jij dit al?" plus een persoonlijke vraag die discussie uitlokt (bijvoorbeeld "Team X of team Y?", "Hoe vaak…?" of "Welke… moet van jou op 1?"). Zet er nooit "typ dit" in.
 6. **Shorts-spin-offs:** 2–3 voorstellen voor Shorts uit dit materiaal, volgens de Shorts-masterprompt (9:16), met hergebruik van de al ingesproken regels.
